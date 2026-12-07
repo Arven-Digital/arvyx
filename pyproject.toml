@@ -26,7 +26,7 @@ Repository = "https://github.com/Arven-Digital/arvyx"
 Issues = "https://github.com/Arven-Digital/arvyx/issues"
 
 [project.optional-dependencies]
-secret-edge = ["PyJWT[crypto]>=2.14.0,<3", "cryptography>=50.0.1,<51"]
+secret-edge = ["PyJWT[crypto]>=2.14.0,<3", "cryptography>=50.0.1,<52"]
 
 [project.scripts]
 amc = "arvyx_control.onboarding_cli:main"
